@@ -18,14 +18,14 @@ library:
 
     - name: sssf
       description: "Super Simple Software Factory — deploy and operate repeatable agents+code workflows (ADWs) in any codebase. Use when the user says /sssf install, wants to create/run/update an ADW, manage the agent roster in sssf.config.yaml, or observe running agent workflows. Keywords - sssf, software factory, ADW, AI developer workflow, agent pipeline, install factory."
-      source: https://github.com/yhuangsh/super-simple-software-factory/blob/main/.claude/skills/sssf/SKILL.md
-      # pinned to the fork (fix merged to main) until upstream PR disler/super-simple-software-factory#21 merges;
-      # after merge, either sync the fork or repoint to disler/super-simple-software-factory
+      # repointed to upstream disler/super-simple-software-factory (fork PR #21 fix merged upstream)
+      source: https://github.com/disler/super-simple-software-factory/blob/main/.claude/skills/sssf/SKILL.md
 
     - name: sssf-sandbox-orchestrator
       description: "Drive the six-phase sandbox mount system from the host — mount throwaway exe.dev VMs, run the Super Simple Software Factory inside them, watch from outside, harvest the commits, tear down. Use when the user says mount a sandbox, run the factory in a sandbox, spin up N sandboxes, best-of-N, check on a run, harvest a run's commits, or tear down. Keywords - sandbox, mount, exe.dev VM, run id, fan out, best-of-N, harvest, bundle, teardown, reap."
-      # pinned to the fork: private-repo bundle fill, pass-managed CN provider keys, pi-based gate
-      source: https://github.com/yhuangsh/inkwell-agent-sandboxes-and-software-factory/blob/main/.claude/skills/sssf-sandbox-orchestrator/SKILL.md
+      # repointed to upstream disler/inkwell-agent-sandboxes-and-software-factory
+      # (fork-only extras lost: private-repo bundle fill, pass-managed CN provider keys, pi-based gate)
+      source: https://github.com/disler/inkwell-agent-sandboxes-and-software-factory/blob/main/.claude/skills/sssf-sandbox-orchestrator/SKILL.md
       requires: [skill:sssf, skill:sandbox-exe-dev]
   agents: []
   prompts: []
