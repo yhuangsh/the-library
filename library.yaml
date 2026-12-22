@@ -12,7 +12,7 @@ default_dirs:
 library:
   skills:
     - name: agent-factory
-      description: "Pi-native software factory v0.5.0 with an autonomous build/iterate/deploy loop, one-command CLI (uvx agent-factory new), exe.dev VMs or multiple local factories, optional agent-factory-index registration, and GitHub OAuth push/pull from any factory console. /skill:agent-factory new [task] mounts a purpose VM, adapts the roster to your authenticated Pi models, and deploys a sanity-check app; submit tasks from the web console."
+      description: "Pi-native software factory v0.6.0 with an autonomous build/iterate/deploy loop, one-command CLI (uvx agent-factory new), exe.dev VMs or multiple local factories, agent-factory-index registration, and GitHub OAuth push/pull with a step-by-step console wizard. /skill:agent-factory new [task] mounts a purpose VM, adapts the roster to your authenticated Pi models, and deploys a sanity-check app; submit tasks from the web console."
       source: https://github.com/yhuangsh/agent-factory/blob/main/.pi/skills/agent-factory/SKILL.md
 
     - name: sandbox-exe-dev
